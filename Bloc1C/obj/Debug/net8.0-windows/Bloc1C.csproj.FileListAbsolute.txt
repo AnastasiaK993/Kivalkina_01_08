@@ -1,0 +1,16 @@
+C:\Users\st310-05\Desktop\kivalkina\Bloc1C\Bloc1C\obj\Debug\net8.0-windows\Bloc1C.Form1.resources
+C:\Users\st310-05\Desktop\kivalkina\Bloc1C\Bloc1C\obj\Debug\net8.0-windows\Bloc1C.csproj.GenerateResource.cache
+C:\Users\st310-05\Desktop\kivalkina\Bloc1C\Bloc1C\obj\Debug\net8.0-windows\Bloc1C.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-05\Desktop\kivalkina\Bloc1C\Bloc1C\obj\Debug\net8.0-windows\Bloc1C.AssemblyInfoInputs.cache
+C:\Users\st310-05\Desktop\kivalkina\Bloc1C\Bloc1C\obj\Debug\net8.0-windows\Bloc1C.AssemblyInfo.cs
+C:\Users\st310-05\Desktop\kivalkina\Bloc1C\Bloc1C\obj\Debug\net8.0-windows\Bloc1C.csproj.CoreCompileInputs.cache
+C:\Users\st310-05\Desktop\kivalkina\Bloc1C\Bloc1C\bin\Debug\net8.0-windows\Bloc1C.exe
+C:\Users\st310-05\Desktop\kivalkina\Bloc1C\Bloc1C\bin\Debug\net8.0-windows\Bloc1C.deps.json
+C:\Users\st310-05\Desktop\kivalkina\Bloc1C\Bloc1C\bin\Debug\net8.0-windows\Bloc1C.runtimeconfig.json
+C:\Users\st310-05\Desktop\kivalkina\Bloc1C\Bloc1C\bin\Debug\net8.0-windows\Bloc1C.dll
+C:\Users\st310-05\Desktop\kivalkina\Bloc1C\Bloc1C\bin\Debug\net8.0-windows\Bloc1C.pdb
+C:\Users\st310-05\Desktop\kivalkina\Bloc1C\Bloc1C\obj\Debug\net8.0-windows\Bloc1C.dll
+C:\Users\st310-05\Desktop\kivalkina\Bloc1C\Bloc1C\obj\Debug\net8.0-windows\refint\Bloc1C.dll
+C:\Users\st310-05\Desktop\kivalkina\Bloc1C\Bloc1C\obj\Debug\net8.0-windows\Bloc1C.pdb
+C:\Users\st310-05\Desktop\kivalkina\Bloc1C\Bloc1C\obj\Debug\net8.0-windows\Bloc1C.genruntimeconfig.cache
+C:\Users\st310-05\Desktop\kivalkina\Bloc1C\Bloc1C\obj\Debug\net8.0-windows\ref\Bloc1C.dll
